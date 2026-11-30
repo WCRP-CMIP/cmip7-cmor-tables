@@ -24,7 +24,8 @@
             "PMIP": "Palaeoclimate modelling intercomparison project: assessment of paleoclimate i.e. climate thousands of years or more in the past.",
             "PolMIP": "Policy-Aligned Model Intercomparison Project (PolMIP). PolMIP is designed as a complementary effort to existing MIPs. While ScenarioMIP explores the breadth of future forcing levels under idealized assumptions, PolMIP focuses on the depth of policy-driven pathways, offering higher fidelity for regions where specific mitigation strategies and timelines are defined. By providing a coordinated infrastructure for policy-driven scenario simulations, PolMIP aims to deliver actionable science for national climate assessments, enhance the policy relevance of CMIP, and foster closer collaboration between the climate modeling community and policymakers. Ultimately, PolMIP seeks to ensure that the next generation of climate projections is not only scientifically robust but also deeply rooted in the real-world decisions shaping our collective future.",
             "RFMIP": "Radiative Forcing Model Intercomparison Project: characterisation of radiative forcing within models.",
-            "ScenarioMIP": "Future scenario experiments. Exploration of the future climate under a (selected) range of possible boundary conditions. In CMIP7, the priority tier for experiments is conditional on whether you are doing emissions- or concentration-driven simulations. There is no way to express this in the CVs (nor time to implement something to handle this conditionality). This means that, for your particular situation, some experiments may be at a lower tier than is listed in the CVs. For example, the `vl` scenario is tier 1 for concentration-driven models and tier 2 for emissions-driven models. However, in the CVs, we have used the highest priority tier (across all the possible conditionalities). Hence `vl` is listed as tier 1 in the CVs (even though it is actually tier 2 for emissions-driven models). For details, please see the full description in the ScenarioMIP description papers."
+            "ScenarioMIP": "Future scenario experiments. Exploration of the future climate under a (selected) range of possible boundary conditions. In CMIP7, the priority tier for experiments is conditional on whether you are doing emissions- or concentration-driven simulations. There is no way to express this in the CVs (nor time to implement something to handle this conditionality). This means that, for your particular situation, some experiments may be at a lower tier than is listed in the CVs. For example, the `vl` scenario is tier 1 for concentration-driven models and tier 2 for emissions-driven models. However, in the CVs, we have used the highest priority tier (across all the possible conditionalities). Hence `vl` is listed as tier 1 in the CVs (even though it is actually tier 2 for emissions-driven models). For details, please see the full description in the ScenarioMIP description papers.",
+            "TIPMIP": "TIPMIP is an international intercomparison project that aims to systematically advance our understanding of nonlinear tipping dynamics in various Earth system components, and assess the associated uncertainties and risks. At present, no MIP exists which focuses specifically on identifying and evaluating the risks of tipping dynamics in the Earth system. Filling this gap, TIPMIP will shed light on critical processes currently underrepresented in other MIPs and in Earth system models."
         },
         "area_label": {
             "air": "Data come solely from regions occupied by air (this isn't always the case e.g. if a variable is reported at sea level pressure but there is a mountain then the surface would not be air).",
@@ -507,6 +508,96 @@
                 "start_year": 1850,
                 "tier": 2
             },
+            "esm-hist-GHG": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical greenhouse gas forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical greenhouse gas forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-GHG",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
+            "esm-hist-O3": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-O3",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
+            "esm-hist-aer": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical aerosol forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical aerosol forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-aer",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
+            "esm-hist-lu": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical land-use and land-cover forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical land-use and land-cover forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-lu",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
+            "esm-hist-nat": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical natural forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical natural forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-nat",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
             "esm-hist-nofire": {
                 "activity_id": [
                     "FireMIP"
@@ -538,6 +629,24 @@
                 ],
                 "start_year": "",
                 "tier": 2
+            },
+            "esm-hist-volc": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical volcanic stratospheric aerosol forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical volcanic stratospheric aerosol forcing (with extension using forcings from the `esm-scen7-m` scenario simulation). All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-hist-volc",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": 1850,
+                "tier": 3
             },
             "esm-piControl": {
                 "activity_id": [
@@ -931,6 +1040,60 @@
                 "start_year": 2022,
                 "tier": 1
             },
+            "esm-scen7-m-GHG": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to greenhouse gas forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "end_year": 2100,
+                "experiment": "Response to greenhouse gas forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-scen7-m-GHG",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-hist-GHG"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
+            "esm-scen7-m-O3": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "end_year": 2100,
+                "experiment": "Response to tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-scen7-m-O3",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-hist-O3"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
+            "esm-scen7-m-aer": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to aerosol forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "end_year": 2100,
+                "experiment": "Response to aerosol forcing in the `esm-scen7-m` scenario. All other conditions are kept the same as esm-piControl.",
+                "experiment_id": "esm-scen7-m-aer",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-hist-aer"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
             "esm-scen7-m-ext": {
                 "activity_id": [
                     "ScenarioMIP"
@@ -1313,9 +1476,9 @@
                 "activity_id": [
                     "DAMIP"
                 ],
-                "description": "Response to historical greenhouse gas forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "description": "Response to historical greenhouse gas forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "end_year": 2035,
-                "experiment": "Response to historical greenhouse gas forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment": "Response to historical greenhouse gas forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "experiment_id": "hist-GHG",
                 "min_number_yrs_per_sim": 186,
                 "parent_activity_id": [
@@ -1327,13 +1490,31 @@
                 "start_year": 1850,
                 "tier": 1
             },
+            "hist-O3": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment_id": "hist-O3",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
             "hist-aer": {
                 "activity_id": [
                     "DAMIP"
                 ],
-                "description": "Response to historical aerosol forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "description": "Response to historical aerosol forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "end_year": 2035,
-                "experiment": "Response to historical aerosol forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment": "Response to historical aerosol forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "experiment_id": "hist-aer",
                 "min_number_yrs_per_sim": 186,
                 "parent_activity_id": [
@@ -1345,13 +1526,31 @@
                 "start_year": 1850,
                 "tier": 1
             },
+            "hist-lu": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical land-use and land-cover forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical land-use and land-cover forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment_id": "hist-lu",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "piControl"
+                ],
+                "start_year": 1850,
+                "tier": 2
+            },
             "hist-nat": {
                 "activity_id": [
                     "DAMIP"
                 ],
-                "description": "Response to historical natural forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "description": "Response to historical natural forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "end_year": 2035,
-                "experiment": "Response to historical natural forcing (with extension using forcings from the `m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment": "Response to historical natural forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
                 "experiment_id": "hist-nat",
                 "min_number_yrs_per_sim": 186,
                 "parent_activity_id": [
@@ -1484,6 +1683,24 @@
                 ],
                 "start_year": 1850,
                 "tier": 2
+            },
+            "hist-volc": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to historical volcanic stratospheric aerosol forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "end_year": 2035,
+                "experiment": "Response to historical volcanic stratospheric aerosol forcing (with extension using forcings from the `scen7-m` scenario simulation). All other conditions are kept the same as piControl.",
+                "experiment_id": "hist-volc",
+                "min_number_yrs_per_sim": 186,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "piControl"
+                ],
+                "start_year": 1850,
+                "tier": 3
             },
             "histSST": {
                 "activity_id": [
@@ -2875,6 +3092,60 @@
                 "start_year": 2022,
                 "tier": 1
             },
+            "scen7-m-GHG": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to greenhouse gas forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "end_year": 2100,
+                "experiment": "Response to greenhouse gas forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "experiment_id": "scen7-m-GHG",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "hist-GHG"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
+            "scen7-m-O3": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "end_year": 2100,
+                "experiment": "Response to tropospheric and stratospheric ozone concentration changes (these are prescribed throughout the atmospheric column) forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "experiment_id": "scen7-m-O3",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "hist-O3"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
+            "scen7-m-aer": {
+                "activity_id": [
+                    "DAMIP"
+                ],
+                "description": "Response to aerosol forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "end_year": 2100,
+                "experiment": "Response to aerosol forcing in the `scen7-m` scenario. All other conditions are kept the same as piControl.",
+                "experiment_id": "scen7-m-aer",
+                "min_number_yrs_per_sim": 65,
+                "parent_activity_id": [
+                    "DAMIP"
+                ],
+                "parent_experiment_id": [
+                    "hist-aer"
+                ],
+                "start_year": 2036,
+                "tier": 3
+            },
             "scen7-m-ext": {
                 "activity_id": [
                     "ScenarioMIP"
@@ -3161,6 +3432,168 @@
                     "scen7-vl"
                 ],
                 "start_year": 2101,
+                "tier": 1
+            },
+            "tip-esm-E-e": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Ramp-up experiment with a constant warming rate of 2 degree C per century.",
+                "end_year": "",
+                "experiment": "Ramp-up experiment with a constant warming rate of 2 degree C per century.",
+                "experiment_id": "tip-esm-E-e",
+                "min_number_yrs_per_sim": 200,
+                "parent_activity_id": [
+                    "CMIP"
+                ],
+                "parent_experiment_id": [
+                    "esm-piControl"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ec": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation starting at 1.5 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation starting at 1.5 degree C GWL.",
+                "experiment_id": "tip-esm-E-ec",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-e"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ee": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation starting at 2.0 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation starting at 2.0 degree C GWL.",
+                "experiment_id": "tip-esm-E-ee",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-e"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ee50e": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Ramp-down simulation with CO2 emissions that are the negative of those used in the ramp-up, starting 50 years into `tip-esm-E-ee`.",
+                "end_year": "",
+                "experiment": "Ramp-down simulation with CO2 emissions that are the negative of those used in the ramp-up, starting 50 years into `tip-esm-E-ee`.",
+                "experiment_id": "tip-esm-E-ee50e",
+                "min_number_yrs_per_sim": 100,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-ee"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-eg": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation starting at 3.0 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation starting at 3.0 degree C GWL.",
+                "experiment_id": "tip-esm-E-eg",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-e"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ei": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation starting at 4.0 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation starting at 4.0 degree C GWL.",
+                "experiment_id": "tip-esm-E-ei",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-e"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ei50e": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Ramp-down simulation with CO2 emissions that are the negative of those used in the ramp-up, starting 50 years into `tip-esm-E-ei`.",
+                "end_year": "",
+                "experiment": "Ramp-down simulation with CO2 emissions that are the negative of those used in the ramp-up, starting 50 years into `tip-esm-E-ei`.",
+                "experiment_id": "tip-esm-E-ei50e",
+                "min_number_yrs_per_sim": 200,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-ei"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ei50ee": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation, branching from a simulation with declining global-mean temperature, starting at 2.0 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation, branching from a simulation with declining global-mean temperature, starting at 2.0 degree C GWL.",
+                "experiment_id": "tip-esm-E-ei50ee",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-ei50e"
+                ],
+                "start_year": "",
+                "tier": 1
+            },
+            "tip-esm-E-ek": {
+                "activity_id": [
+                    "TIPMIP"
+                ],
+                "description": "Zero CO2 emissions simulation starting at 5.0 degree C GWL.",
+                "end_year": "",
+                "experiment": "Zero CO2 emissions simulation starting at 5.0 degree C GWL.",
+                "experiment_id": "tip-esm-E-ek",
+                "min_number_yrs_per_sim": 300,
+                "parent_activity_id": [
+                    "TIPMIP"
+                ],
+                "parent_experiment_id": [
+                    "tip-esm-E-e"
+                ],
+                "start_year": "",
                 "tier": 1
             },
             "vl-cf": {
