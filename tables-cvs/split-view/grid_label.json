@@ -188,5 +188,13 @@
     "g281": "Horizontal grid cell with a tripolar grid type and 0.5 x 0.5 degree resolution.",
     "g282": "Horizontal grid cell with a tripolar grid type and 0.5 x 0.5 degree resolution.",
     "g283": "Horizontal grid cell with a quadratic spectral gaussian grid type and 0.9375 x 0.935 degree resolution.",
-    "g284": "Horizontal grid cell with a tripolar grid type."
+    "g284": "Horizontal grid cell with a tripolar grid type.",
+    "g286": "Horizontal grid cell with a tripolar grid type.",
+    "g287": "Horizontal grid cell with a displaced pole grid type and 1.125 x 0.53 degree resolution.",
+    "g288": "Horizontal grid cell with a displaced pole grid type and 1.125 x 0.53 degree resolution.",
+    "g289": "Horizontal grid cell with a tripolar grid type and 1 x 1 degree resolution.",
+    "g290": "Horizontal grid cell with a cubed sphere grid type and 1 x 1 degree resolution.",
+    "g291": "Horizontal grid cell with a quadratic spectral gaussian grid type.",
+    "g292": "Horizontal grid cell with a plane projection grid type and 4 x 4 km resolution.",
+    "g293": "Horizontal grid cell with a plane projection grid type and 16 x 16 km resolution."
 }

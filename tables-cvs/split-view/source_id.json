@@ -99,6 +99,10 @@
         "source": "IPSL-CM6-ESMCO2: atmosphere: lmdz6-5; land-surface: orchidee-v2; ocean-biogeochemistry: pisces-v2; ocean: nemo-v3-6; sea-ice: lim3",
         "source_id": "IPSL-CM6-ESMCO2"
     },
+    "IPSL-CM7A": {
+        "source": "IPSL-CM7A: atmosphere: lmdz6-5-dynamico; land-surface: orchidee-v4-3-2; ocean-biogeochemistry: pisces-v2; ocean: nemo-v4-2; sea-ice: si3-v4-2",
+        "source_id": "IPSL-CM7A"
+    },
     "KACE-2-0-G": {
         "source": "KACE-2-0-G: aerosol: glomap-mode; atmosphere: metum-ga7-1; atmospheric-chemistry: ukca; land-surface: jules-v5-3; ocean-biogeochemistry: topaz2; ocean: nemo3-6; sea-ice: cice5",
         "source_id": "KACE-2-0-G"
