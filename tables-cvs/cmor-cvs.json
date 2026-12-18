@@ -3885,7 +3885,11 @@
             "g290": "Horizontal grid cell with a cubed sphere grid type and 1 x 1 degree resolution.",
             "g291": "Horizontal grid cell with a quadratic spectral gaussian grid type.",
             "g292": "Horizontal grid cell with a plane projection grid type and 4 x 4 km resolution.",
-            "g293": "Horizontal grid cell with a plane projection grid type and 16 x 16 km resolution."
+            "g293": "Horizontal grid cell with a plane projection grid type and 16 x 16 km resolution.",
+            "g294": "Horizontal grid cell with a basin by latitude grid type.",
+            "g295": "Horizontal grid cell with a tripolar grid type.",
+            "g296": "Horizontal grid cell with a tripolar grid type.",
+            "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution."
         },
         "horizontal_label": {
             "hm": "Data reported as a mean over some horizontal area.",
@@ -4129,6 +4133,10 @@
                 "source": "IITM-ESMv3-LR: atmosphere: gfs; land-surface: noah-lsm; ocean-biogeochemistry: topaz1; ocean: mom4p1; sea-ice: sis1",
                 "source_id": "IITM-ESMv3-LR"
             },
+            "IPSL-CM6-ESM-INCA": {
+                "source": "IPSL-CM6-ESM-INCA: atmosphere: lmdz6-5; atmospheric-chemistry: inca-v7; land-surface: orchidee-v2; ocean-biogeochemistry: pisces-v2; ocean: nemo-v3-6; sea-ice: lim3",
+                "source_id": "IPSL-CM6-ESM-INCA"
+            },
             "IPSL-CM6-ESMCO2": {
                 "source": "IPSL-CM6-ESMCO2: atmosphere: lmdz6-5; land-surface: orchidee-v2; ocean-biogeochemistry: pisces-v2; ocean: nemo-v3-6; sea-ice: lim3",
                 "source_id": "IPSL-CM6-ESMCO2"
@@ -4145,9 +4153,17 @@
                 "source": "KIOST-ESM2: aerosol: am4-2-aerosol; atmosphere: am4-2; atmospheric-chemistry: am4-2-chemistry; land-surface: lm4-2; ocean-biogeochemistry: cobaltv3; ocean: mom6-kiost-esm2; sea-ice: sis2-kiost-esm2",
                 "source_id": "KIOST-ESM2"
             },
+            "MIROC7": {
+                "source": "MIROC7: aerosol: sprintars; atmosphere: miroc7-agcm; land-surface: miroc7-ils; ocean: coco-4-9",
+                "source_id": "MIROC7"
+            },
             "MRI-ESM3-4": {
                 "source": "MRI-ESM3-4: aerosol: masingar-mk-3r2; atmosphere: mri-agcm4-4; atmospheric-chemistry: mri-ccm3-2; land-surface: mri-agcm4-4-land-surface; ocean-biogeochemistry: mricom-5-4-ocean-biogeochemistry; ocean: mricom-5-4; sea-ice: mricom-5-4-sea-ice",
                 "source_id": "MRI-ESM3-4"
+            },
+            "NUIST-ESM4": {
+                "source": "NUIST-ESM4: atmosphere: echam6-3-nesm; land-surface: jsbach3-1-nesm; ocean: nemo5-0-nesm; sea-ice: cice6-0-nesm",
+                "source_id": "NUIST-ESM4"
             },
             "NorESM3-LM": {
                 "source": "NorESM3-LM: aerosol: oslo-aero-v3; atmosphere: cam7-nor; atmospheric-chemistry: oslo-tropstrat-v3; land-ice: cism3-nor; land-surface: clm6-fates-nor; ocean-biogeochemistry: ihamocc2; ocean: blom2; sea-ice: cice6-6-3-nor",
