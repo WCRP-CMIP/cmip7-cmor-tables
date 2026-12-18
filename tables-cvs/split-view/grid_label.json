@@ -196,5 +196,9 @@
     "g290": "Horizontal grid cell with a cubed sphere grid type and 1 x 1 degree resolution.",
     "g291": "Horizontal grid cell with a quadratic spectral gaussian grid type.",
     "g292": "Horizontal grid cell with a plane projection grid type and 4 x 4 km resolution.",
-    "g293": "Horizontal grid cell with a plane projection grid type and 16 x 16 km resolution."
+    "g293": "Horizontal grid cell with a plane projection grid type and 16 x 16 km resolution.",
+    "g294": "Horizontal grid cell with a basin by latitude grid type.",
+    "g295": "Horizontal grid cell with a tripolar grid type.",
+    "g296": "Horizontal grid cell with a tripolar grid type.",
+    "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution."
 }
