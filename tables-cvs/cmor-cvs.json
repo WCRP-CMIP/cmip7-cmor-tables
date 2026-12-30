@@ -3889,7 +3889,8 @@
             "g294": "Horizontal grid cell with a basin by latitude grid type.",
             "g295": "Horizontal grid cell with a tripolar grid type.",
             "g296": "Horizontal grid cell with a tripolar grid type.",
-            "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution."
+            "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution.",
+            "g298": "Horizontal grid cell with a tripolar grid type."
         },
         "horizontal_label": {
             "hm": "Data reported as a mean over some horizontal area.",
@@ -4076,6 +4077,10 @@
             "CAS-ESM3-0-CSM-HR": {
                 "source": "CAS-ESM3-0-CSM-HR: atmosphere: iap-agcm5-0; land-surface: colm2024; ocean: licom-v3-5; sea-ice: m-sim",
                 "source_id": "CAS-ESM3-0-CSM-HR"
+            },
+            "CMCC-ESM3": {
+                "source": "CMCC-ESM3: atmosphere: cam-6-3-cmcc; land-surface: clm-5-1-cmcc; land-surface: hydros-1-0-cmcc; ocean-biogeochemistry: bfm-5-3-cmcc; ocean: nemo-4-2-cmcc; sea-ice: cice-6-2-cmcc",
+                "source_id": "CMCC-ESM3"
             },
             "CNRM-ESM2-1e": {
                 "source": "CNRM-ESM2-1e: aerosol: tactic; atmosphere: arpege-climat-version-6-3; atmospheric-chemistry: reprobus-c-v2-0; land-surface: surfex-v8-modeling-platform; ocean-biogeochemistry: piscesv2-gas; ocean: nemo-v3-6; sea-ice: gelato",

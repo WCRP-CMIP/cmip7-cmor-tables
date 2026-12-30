@@ -200,5 +200,6 @@
     "g294": "Horizontal grid cell with a basin by latitude grid type.",
     "g295": "Horizontal grid cell with a tripolar grid type.",
     "g296": "Horizontal grid cell with a tripolar grid type.",
-    "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution."
+    "g297": "Horizontal grid cell with a regular latitude longitude grid type and 0.5 x 0.5 degree resolution.",
+    "g298": "Horizontal grid cell with a tripolar grid type."
 }
